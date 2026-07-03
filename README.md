@@ -37,23 +37,8 @@ todo-app/
 │── README.md
 ```
 
-## 📸 Screenshot
 
-> Add a screenshot of your application here.
 
-Example:
-
-```text
-README.md
-images/
-   screenshot.png
-```
-
-Then include:
-
-```markdown
-![Todo App Screenshot](images/screenshot.png)
-```
 
 ## ⚙️ Installation
 
